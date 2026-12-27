@@ -8,6 +8,7 @@
     "url": "https://negarit.social"
   },
   "homepage": "https://negarit.social/help/ai-assistants",
+  "privacyPolicyUrl": "https://negarit.social/privacy",
   "license": "AGPL-3.0",
   "keywords": [
     "social-media",
