@@ -1,0 +1,17 @@
+{
+  "name": "negarit-social",
+  "version": "1.0.0",
+  "description": "Plan, draft and schedule social media posts in your Negarit workspace, and check what is scheduled and how it did.",
+  "author": {
+    "name": "Leseb Technology PLC",
+    "email": "hello@negarit.social",
+    "url": "https://negarit.social"
+  },
+  "homepage": "https://negarit.social/help/ai-assistants",
+  "license": "AGPL-3.0",
+  "keywords": [
+    "social-media",
+    "scheduling",
+    "marketing"
+  ]
+}

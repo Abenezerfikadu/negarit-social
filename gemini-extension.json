@@ -1,0 +1,10 @@
+{
+  "name": "negarit-social",
+  "version": "1.0.0",
+  "description": "Plan, draft and schedule social media posts in your Negarit workspace, and check what is scheduled and how it did.",
+  "mcpServers": {
+    "negarit-social": {
+      "httpUrl": "https://negarit.social/mcp-oauth-dynamic"
+    }
+  }
+}

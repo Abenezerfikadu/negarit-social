@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "negarit-social": {
+      "type": "http",
+      "url": "https://negarit.social/mcp-oauth-claude"
+    }
+  }
+}
